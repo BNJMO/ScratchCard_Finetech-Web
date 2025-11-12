@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
 export default defineConfig({
-  base: '/ScratchCard_Finetech-Web/',
+  base: '/ScratchCard_Fintech-Web/',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',
